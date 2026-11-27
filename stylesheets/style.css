@@ -1,0 +1,198 @@
+
+body {
+    background-color: #05241E;
+    color: white;
+    font-family: "Helvetica Neue", sans-serif;
+    font-weight: 300;
+}
+
+section {
+    width: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Первый экран */
+
+.hero {
+    height: 1103px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-family: "Tektur", sans-serif;
+}
+
+.hero h1 {
+    font-size: 311px;
+    font-weight: 700;
+    line-height: 1.15;
+    -webkit-text-stroke: 148px #05241E;
+    paint-order: stroke fill;
+}
+
+.hero p {
+    font-size: 51px;
+    font-weight: 500;
+    margin-top: -20px;
+    -webkit-text-stroke: 40px #05241E;
+    paint-order: stroke fill;
+}
+/* Кольца первого экрана */
+
+.ring {
+    position: absolute;
+    border: 2px solid #FFFFFF;
+    border-radius: 50%;
+}
+
+
+/* Кольца первого экрана */
+
+.ring {
+    position: absolute;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.ring-left-small,
+.ring-right-small {
+    top: 309px;
+    width: 457px;
+    height: 457px;
+}
+
+.ring-left-medium,
+.ring-right-medium {
+    top: 137px;
+    width: 817px;
+    height: 817px;
+}
+
+.ring-left-large,
+.ring-right-large {
+    top: 0;
+    width: 1092px;
+    height: 1092px;
+}
+
+.ring-left-small {
+    left: 313px;
+}
+
+.ring-right-small {
+    right: 313px;
+}
+
+.ring-left-medium {
+    left: 128px;
+}
+
+.ring-right-medium {
+    right: 128px;
+}
+
+.ring-left-large {
+    left: 0;
+}
+
+.ring-right-large {
+    right: 0;
+}
+
+
+/* Навигационные боксы */
+
+.label {
+    position: absolute;
+    background-color: #05241E;
+    border: 3px solid white;
+    border-radius: 12px;
+    padding: 5px 12px;
+    font-family: "Fira Mono", monospace;
+    font-size: 28px;
+    font-weight: 500;
+    white-space: nowrap;
+    z-index: 1;
+}
+
+.label-way {
+    top: 108px;
+    left: 54px;
+}
+
+.label-wpt {
+    top: 590px;
+    left: 18px;
+}
+
+.label-navigation {
+    top: 985px;
+    left: 190px;
+}
+
+.label-north {
+    top: 110px;
+    left: 38px;
+}
+
+.label-south {
+    top: 977px;
+    left: 790px;
+}
+
+.label-hdop {
+    top: 300px;
+    right: -22px;
+}
+
+.label-no-fix {
+    top: 24px;
+    left: 544px;
+}
+
+.label-mp {
+    top: 950px;
+    right: 190px;
+}
+
+/* Стрелки */
+
+.arrows {
+    position: absolute;
+}
+
+.arrows-left-small {
+    width: 52px;
+    top: 207px;
+    left: -15px;
+}
+
+.arrows-left-medium {
+    width: 140px;
+    top: -5px;
+    left: 183px;
+}
+
+.arrows-right-small {
+    width: 52px;
+    top: -35px;
+    right: 98px;
+    transform: scaleY(-1) rotate(-106deg);
+}
+
+.arrows-right-medium {
+    width: 140px;
+    bottom: 20px;
+    right: 130px;
+    transform: scaleY(-1) rotate(52deg);
+}
