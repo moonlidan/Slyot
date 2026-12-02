@@ -47,14 +47,6 @@ img {
     -webkit-text-stroke: 40px #05241E;
     paint-order: stroke fill;
 }
-/* Кольца первого экрана */
-
-.ring {
-    position: absolute;
-    border: 2px solid #FFFFFF;
-    border-radius: 50%;
-}
-
 
 /* Кольца первого экрана */
 
@@ -195,4 +187,123 @@ img {
     bottom: 20px;
     right: 130px;
     transform: scaleY(-1) rotate(52deg);
+}
+
+.navigation {
+    padding-top: 46px;
+}
+
+.coordinates {
+    width: 100%;
+    overflow: hidden;
+}
+
+.coordinates img {
+    display: block;
+    height: 139px;
+    width: auto;
+    max-width: none;
+}
+
+.navigation-content {
+    display: flex;
+    align-items: flex-start;
+    padding: 62px 95px 0;
+    justify-content: space-between;
+}
+
+.compass {
+    position: relative;
+    width: 544px;
+    height: 603px;
+    flex-shrink: 0;
+}
+
+.compass-base {
+    position: absolute;
+    width: 438px;
+    top: 60px;
+    left: 68px;
+}
+
+.compass-arrow {
+    position: absolute;
+    width: 544px;
+    top: 10px;
+    left: 0;
+}
+
+.compass span {
+    position: absolute;
+    font-family: "Fira Mono", monospace;
+    font-size: 43px;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.north {
+    top: 0;
+    left: 277px;
+}
+
+.south {
+    top: 515px;
+    left: 276px;
+}
+
+.west {
+    top: 259px;
+    left: 30px;
+}
+
+.east {
+    top: 259px;
+    left: 524px;
+}
+
+.navigation-text {
+    display: flex;
+    flex-direction: column;
+    gap: 69px;
+    width: 747px;
+}
+
+.navigation-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.navigation-row p {
+    width: 647px;
+    font-size: 39px;
+    font-weight: 300;
+    line-height: 113.5%;
+    text-wrap: pretty;
+}
+
+
+.signal {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 113.5%;
+}
+
+.dots {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.dot {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.signal,
+.dots {
+    width: 84px;
+    flex-shrink: 0;
 }
