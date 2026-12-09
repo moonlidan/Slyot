@@ -557,13 +557,11 @@ img {
     display: flex;
     align-items: center;
     overflow: hidden;
-    background: repeating-linear-gradient(
-        to bottom,
-        currentColor 0,
-        currentColor 0.06vw,
-        transparent 0.06vw,
-        transparent 33.3%
-    );
+    background: repeating-linear-gradient(to bottom,
+            currentColor 0,
+            currentColor 0.06vw,
+            transparent 0.06vw,
+            transparent 33.3%);
 }
 
 .panel-targets {
@@ -674,10 +672,8 @@ img {
     height: 2.2vw;
     border-left: 0.12vw solid currentColor;
     border-right: 0.12vw solid currentColor;
-    background: linear-gradient(
-        currentColor,
-        currentColor
-    ) center / 100% 0.12vw no-repeat;
+    background: linear-gradient(currentColor,
+            currentColor) center / 100% 0.12vw no-repeat;
 }
 
 .scale-fill {
@@ -697,6 +693,7 @@ img {
     justify-content: space-between;
     font-size: 1.3vw;
 }
+
 .panel-intro .signal {
     width: 4.2vw;
     font-size: 1.9vw;
@@ -716,7 +713,6 @@ img {
 .panel-compass .compass-arrow {
     width: 14.5vw;
     top: 0.3vw;
-    left: 0;
 }
 
 .panel-compass .compass span {
@@ -724,7 +720,6 @@ img {
 }
 
 .panel-compass .north {
-    top: 0;
     left: 7.4vw;
 }
 

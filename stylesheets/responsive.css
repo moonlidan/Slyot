@@ -1,17 +1,352 @@
-/* Laptop */
+/* комп */
 
 @media (max-width: 1280px) {
 
 }
 
-/* Tablet */
+/* айпад */
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
 
+    /* Пятый блок */
+
+    .panel {
+        display: grid;
+        grid-template-columns: 42.5% 34.5% 23%;
+        grid-template-rows: 24vw 4vw 23.5vw 3vw 15vw;
+        height: auto;
+    }
+
+    .panel-main,
+    .panel-middle,
+    .panel-right,
+    .panel-bottom {
+        display: contents;
+    }
+
+    .panel-left {
+        grid-column: 1 / 2;
+        grid-row: 1 / 4;
+        width: 100%;
+        padding: 2vw 1.5vw 5vw 2vw;
+    }
+
+    .panel-bird {
+        grid-column: 2 / 4;
+        grid-row: 1 / 2;
+        height: 100%;
+        border-bottom: none;
+    }
+
+    .panel-bird img {
+        width: 44vw;
+        transform: translateY(-1.5vw);
+    }
+
+    .panel-bird-header .panel-value {
+        margin-left: 0.5vw;
+        margin-top: 1vw;
+    }
+
+    .panel-question {
+        font-size: 4.2vw;
+    }
+
+    .panel-position {
+        grid-column: 2 / 4;
+        grid-row: 2 / 3;
+        height: 100%;
+        padding: 0 1.5vw;
+        align-items: center;
+        font-size: 1.8vw;
+    }
+
+    .panel-position br {
+        display: none;
+    }
+
+    .panel-data {
+        grid-column: 2 / 4;
+        grid-row: 3 / 4;
+        height: 100%;
+        border-bottom: none;
+    }
+
+    .panel-graph {
+        margin-left: 0;
+        border-left: none;
+    }
+
+    .panel-graph p {
+        font-size: 2.1vw;
+        padding: 1vw 1.5vw 1.5vw;
+    }
+
+    .graph-area {
+        border-top: 0.12vw solid white;
+        background: repeating-linear-gradient(
+            to bottom,
+            currentColor 0,
+            currentColor 0.1vw,
+            transparent 0.1vw,
+            transparent 33.3%
+        );
+    }
+
+    .panel-targets {
+        width: 40%;
+    }
+
+    .target-row {
+        font-size: 1.8vw;
+    }
+
+    .panel-human {
+        grid-column: 2 / 3;
+        grid-row: 4 / 5;
+        height: 100%;
+        padding: 0.5vw 3vw 0;
+        font-size: 1.6vw;
+        border-bottom: none;
+        border-right: 0.16vw solid white;
+        border-top: 0.16vw solid white;
+    }
+
+    .panel-scale {
+        grid-column: 2 / 3;
+        grid-row: 5 / 6;
+        height: 100%;
+        padding: 2vw 3vw 0.5vw;
+        gap: 1vw;
+        font-size: 2vw;
+        border-bottom: none;
+        border-right: 0.16vw solid white;
+    }
+    .scale-line,
+    .scale-mark {
+        height: 2.8vw;
+    }
+
+    .scale-fill {
+        height: 0.9vw;
+    }
+
+    .scale-numbers {
+        font-size: 1.7vw;
+    }
+
+    .panel-scheme {
+        grid-column: 1 / 2;
+        grid-row: 4 / 6;
+        height: 100%;
+        justify-content: center;
+        border-top: 0.16vw solid white;
+        border-right: 0.16vw solid white;
+    }
+
+    .panel-scheme img {
+        transform: scaleY(0.8);
+        margin-top: -2vw;
+    }
+
+    .panel-number {
+        grid-column: 1 / 2;
+        grid-row: 3 / 4;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+        padding: 0 2vw 2vw;
+        z-index: 2;
+        pointer-events: none;
+    }
+
+    .panel-compass {
+        grid-column: 3 / 4;
+        grid-row: 4 / 6;
+        width: 100%;
+        height: 100%;
+        border-right: none;
+        border-top: 0.16vw solid white;
+    }
+
+    .panel-compass .compass {
+        transform: scale(0.95);
+    }
 }
 
-/* Mobile */
+/* мобилка */
 
 @media (max-width: 475px) {
 
+    /* Первый блок */
+
+    .hero {
+        height: 152vw;
+    }
+
+    .hero h1 {
+        font-size: 28vw;
+        line-height: 1;
+    }
+
+    .hero p {
+        font-size: 4.5vw;
+        margin-top: -2vw;
+    }
+
+    .hero-text {
+        padding: 1vw;
+    }
+
+    /* Кольца */
+
+    .ring {
+        border-width: 0.2vw;
+    }
+
+    .ring-left-large,
+    .ring-right-large {
+        width: 98vw;
+        height: 98vw;
+    }
+
+    .ring-left-large {
+        top: 0;
+        left: 1vw;
+    }
+
+    .ring-right-large {
+        top: 53vw;
+        right: 1vw;
+    }
+
+    .ring-left-medium,
+    .ring-right-medium {
+        width: 74vw;
+        height: 74vw;
+    }
+
+    .ring-left-medium {
+        top: 12vw;
+        left: 13vw;
+    }
+
+    .ring-right-medium {
+        top: 65vw;
+        right: 13vw;
+    }
+
+    .ring-left-small,
+    .ring-right-small {
+        width: 41vw;
+        height: 41vw;
+    }
+
+    .ring-left-small {
+        top: 28.5vw;
+        left: 29.5vw;
+    }
+
+    .ring-right-small {
+        top: 81.5vw;
+        right: 29.5vw;
+    }
+
+    /* Внутренние кольца */
+
+    .ring-left-small::after,
+    .ring-right-small::after {
+        content: "";
+        position: absolute;
+        width: 17vw;
+        height: 17vw;
+        top: 12vw;
+        left: 12vw;
+        border: 0.2vw solid white;
+        border-radius: 50%;
+    }
+
+    /* Навигационные боксы */
+
+    .label {
+        font-size: 2.3vw;
+        padding: 0.5vw 1vw;
+        border-width: 0.25vw;
+        border-radius: 1vw;
+    }
+
+    .label-navigation {
+        top: 19vw;
+        left: 2.5vw;
+    }
+
+    .label-way {
+        top: 4vw;
+        left: 57vw;
+    }
+
+    .label-wpt {
+        top: 1.5vw;
+        left: 17vw;
+    }
+
+    .label-south {
+        top: 39.5vw;
+        left: 44.5vw;
+    }
+
+    .label-north {
+        top: 43vw;
+        left: 32.5vw;
+    }
+
+    .label-no-fix {
+        top: 55vw;
+        left: 61vw;
+    }
+
+    .label-hdop {
+        top: 55.5vw;
+        left: 16.5vw;
+        right: auto;
+    }
+
+    .label-mp {
+        top: 66vw;
+        left: 1vw;
+        right: auto;
+    }
+
+    /* Стрелки */
+
+    .arrows-left-small {
+        width: 3.6vw;
+        top: -3.7vw;
+        left: 14vw;
+        transform: rotate(90deg);
+    }
+
+    .arrows-left-medium {
+        width: 11vw;
+        top: 21vw;
+        left: 65.8vw;
+        transform: rotate(92deg);
+    }
+
+    .arrows-right-small {
+        width: 3.6vw;
+        top: 18vw;
+        right: -1.3vw;
+        transform: rotate(176deg) scaleY(-1);
+    }
+
+    .arrows-right-medium {
+        width: 11vw;
+        bottom: 5.5vw;
+        left: 8vw;
+        right: auto;
+        transform: rotate(19deg) scaleY(-1);
+    }
 }
+
