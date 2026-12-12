@@ -330,7 +330,8 @@ img {
     left: 3.5vw;
 }
 
-.mobile-way {
+.mobile-way,
+.mobile-walls {
     display: none;
 }
 
@@ -854,3 +855,4 @@ img {
     white-space: nowrap;
     padding-right: 4vw;
 }
+

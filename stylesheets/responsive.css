@@ -348,5 +348,481 @@
         right: auto;
         transform: rotate(19deg) scaleY(-1);
     }
-}
 
+    /* Второй блок */
+
+    .navigation {
+        padding-top: 4vw;
+    }
+
+    .navigation .coordinates img {
+        height: 10vw;
+    }
+
+    .navigation-content {
+        flex-direction: column;
+        align-items: center;
+        padding: 10vw 7vw 0;
+        gap: 7vw;
+    }
+
+    .navigation-content .compass {
+        width: 54vw;
+        height: 60vw;
+    }
+
+    .navigation-content .compass-base {
+        width: 43.5vw;
+        top: 6vw;
+        left: 6.7vw;
+    }
+
+    .navigation-content .compass-arrow {
+        width: 54vw;
+        top: 1vw;
+    }
+
+    .navigation-content .compass span {
+        font-size: 4vw;
+    }
+
+    .navigation-content .north {
+        left: 27.5vw;
+    }
+
+    .navigation-content .south {
+        top: 51vw;
+        left: 27.3vw;
+    }
+
+    .navigation-content .west {
+        top: 25.7vw;
+        left: 3vw;
+    }
+
+    .navigation-content .east {
+        top: 25.7vw;
+        left: 52vw;
+    }
+
+    .navigation-text {
+        width: 100%;
+        gap: 8vw;
+    }
+
+    .navigation-row {
+        gap: 3vw;
+    }
+
+    .navigation-row p {
+        width: 100%;
+        font-size: 3.6vw;
+    }
+
+    .navigation-row .signal {
+        width: 10vw;
+        font-size: 5vw;
+        white-space: nowrap;
+    }
+
+    .navigation-row .dots {
+        width: 10vw;
+        gap: 3.5vw;
+    }
+
+    .navigation-row .dot {
+        width: 6.8vw;
+        height: 6.8vw;
+    }
+
+    /* Третий блок */
+
+    .map {
+        padding: 10vw 4vw 0;
+    }
+
+    .map-content {
+        height: 72vw;
+        transform: scale(1.05);
+    }
+
+    .labyrinth-walls,
+    .desktop-way {
+        display: none;
+    }
+
+    .mobile-walls,
+    .mobile-way {
+        display: block;
+        position: absolute;
+    }
+
+    .mobile-walls {
+        width: 68vw;
+        top: 2vw;
+        left: 4vw;
+    }
+
+    .mobile-way {
+        width: 76vw;
+        top: 6vw;
+        left: 8.5vw;
+    }
+
+    .map .bird {
+        width: 11vw;
+        top: 1vw;
+        left: 0;
+    }
+
+    .map .star {
+        width: 15vw;
+        top: 20vw;
+        left: 75vw;
+    }
+
+    /* Четвертый блок */
+
+    .flight {
+        flex-direction: column;
+        padding: 5vw 7vw 8vw;
+    }
+
+    .flight-visual {
+        width: 100%;
+        height: 94vw;
+    }
+
+    .birds-way {
+        width: 79vw;
+        top: -9vw;
+        left: 6vw;
+        transform: rotate(-15deg);
+    }
+
+    .birds-circle {
+        width: 56vw;
+        top: 0.5vw;
+        left: 14vw;
+        transform: rotate(-14deg);
+    }
+
+    .flight-signal {
+        padding-top: 49vw;
+        gap: 4vw;
+    }
+
+    .flight-signal .signal {
+        width: 12vw;
+        font-size: 5vw;
+        white-space: nowrap;
+    }
+
+    .flight-signal .dots {
+        gap: 2vw;
+    }
+
+    .flight-signal .dot {
+        width: 6.8vw;
+        height: 6.8vw;
+    }
+
+    .flight-info {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        margin-top: -11vw;
+    }
+
+    .flight-description {
+        order: -1;
+        width: 65vw;
+        margin-top: 0;
+        margin-left: 13vw;
+        font-size: 3.8vw;
+    }
+
+    .flight-coordinates {
+        font-size: 14vw;
+        margin-top: 9vw;
+        margin-left: 10vw;
+    }
+
+    .flight-coordinates img {
+        width: 6vw;
+        vertical-align: 5vw;
+        margin: 0 0.5vw;
+    }
+
+    /* Пятый блок */
+
+    .panel {
+        grid-template-columns: 59% 3% 38%;
+        grid-template-rows: 15.5vw 15.5vw 26vw 33vw 55vw 42vw 53vw;
+    }
+
+    .panel-left {
+        height: 100%;
+        grid-column: 1 / 3;
+        grid-row: 1 / 5;
+        padding: 2vw 3vw 12vw 2vw;
+    }
+
+    .panel-description {
+        font-size: 3.5vw;
+    }
+
+    .panel-intro {
+        gap: 2vw;
+    }
+
+    .panel-intro .signal {
+        width: 6vw;
+        font-size: 3.3vw;
+        white-space: nowrap;
+    }
+
+    .panel-bird-large img {
+        width: 49vw;
+        margin-top: -5vw;
+    }
+
+    .panel-value {
+        font-size: 2.5vw;
+        gap: 1vw;
+    }
+
+    .small-dot {
+        width: 1.8vw;
+        height: 1.8vw;
+    }
+
+    .panel-human {
+        grid-column: 3 / 4;
+        grid-row: 1 / 2;
+        padding: 2vw;
+        font-size: 2.5vw;
+        border-top: none;
+        border-right: none;
+        border-bottom: 0.16vw solid white;
+    }
+
+    .panel-scale {
+        grid-column: 3 / 4;
+        grid-row: 2 / 3;
+        padding: 2vw;
+        font-size: 2.4vw;
+        gap: 1vw;
+        border-right: none;
+        border-bottom: 0.16vw solid white;
+    }
+
+    .scale-line,
+    .scale-mark {
+        height: 3.8vw;
+    }
+
+    .scale-fill {
+        height: 1vw;
+    }
+
+    .scale-numbers {
+        font-size: 2.3vw;
+    }
+
+    .panel-position {
+        border-bottom: 0.16vw solid white;
+        grid-column: 3 / 4;
+        grid-row: 3 / 4;
+        font-size: 3.8vw;
+        padding: 2vw;
+        align-items: flex-end;
+    }
+
+    .panel-position br {
+        display: inline;
+    }
+
+    .panel-scheme {
+        grid-column: 3 / 4;
+        grid-row: 4 / 5;
+        border-top: none;
+        border-right: none;
+    }
+
+    .panel-scheme img {
+        margin-top: 0;
+        transform: none;
+    }
+
+    .panel-bird {
+        grid-column: 1 / 4;
+        grid-row: 5 / 6;
+        padding: 4vw 2vw 3vw;
+        border-top: 0.16vw solid white;
+        border-bottom: 0.16vw solid white;
+    }
+
+    .panel-bird img {
+        width: 86vw;
+        margin: 0 auto;
+        transform: none;
+    }
+
+    .panel-bird-header .panel-value {
+        margin-left: 24vw;
+        margin-top: 1vw;
+        font-size: 3.8vw;
+    }
+
+    .panel-bird-header .small-dot {
+        width: 2.7vw;
+        height: 2.7vw;
+    }
+
+    .panel-question {
+        font-size: 8vw;
+    }
+
+    .panel-data {
+        grid-column: 1 / 4;
+        grid-row: 6 / 7;
+        border-bottom: 0.16vw solid white;
+    }
+
+    .panel-graph p {
+        font-size: 3.8vw;
+        padding: 1.5vw 2.5vw;
+    }
+
+    .panel-targets {
+        width: 41%;
+    }
+
+    .target-row {
+        font-size: 3.7vw;
+    }
+
+    .panel-compass {
+        grid-column: 1 / 2;
+        grid-row: 7 / 8;
+        border-top: none;
+        border-right: 0.16vw solid white;
+    }
+
+    .panel-compass .compass {
+        transform: scale(2.8);
+    }
+
+    .panel-number {
+        height: 100%;
+        grid-column: 2 / 4;
+        grid-row: 7 / 8;
+        padding: 4vw 5vw;
+        justify-content: flex-start;
+        align-items: flex-start;
+        pointer-events: auto;
+        z-index: auto;
+    }
+
+    .panel-number .panel-value {
+        font-size: 3.8vw;
+    }
+
+    .panel-number .small-dot {
+        width: 2.7vw;
+        height: 2.7vw;
+    }
+
+    /* Шестой блок */
+
+    .tracks {
+        padding-top: 4vw;
+    }
+
+    .tracks .coordinates img {
+        height: 10vw;
+    }
+
+    .tracks-content {
+        height: 98vw;
+        font-size: 4vw;
+    }
+
+    .tracks-location {
+        gap: 3.5vw;
+        padding: 10vw 6vw 0;
+    }
+
+    .tracks .dot {
+        width: 5vw;
+        height: 5vw;
+    }
+
+    .tracks-time {
+        margin-top: 46vw;
+        padding-right: 9vw;
+        gap: 3vw;
+    }
+
+    .steps img {
+        width: 5.8vw;
+    }
+
+    .steps-left {
+        left: 61vw;
+        top: 35vw;
+    }
+
+    .steps-right {
+        left: 12vw;
+        top: 73vw;
+    }
+
+    .steps img:nth-child(2) {
+        left: 8vw;
+        top: -8vw;
+    }
+
+    .steps img:nth-child(3) {
+        left: 14vw;
+        top: -7vw;
+    }
+
+    .steps img:nth-child(4) {
+        left: 10vw;
+        top: -16vw;
+    }
+
+    .steps img:nth-child(5) {
+        left: 21vw;
+        top: -15vw;
+    }
+
+    .steps img:nth-child(6) {
+        left: 17vw;
+        top: -23vw;
+    }
+
+    .steps img:nth-child(7) {
+        left: 25vw;
+        top: -22vw;
+    }
+
+    .steps img:nth-child(8) {
+        left: 28vw;
+        top: -30vw;
+    }
+
+    .steps img:nth-child(9) {
+        left: 36vw;
+        top: -29vw;
+    }
+
+    /* Седьмой блок */
+
+    .footer {
+        padding: 2vw 0 3vw;
+    }
+
+}
