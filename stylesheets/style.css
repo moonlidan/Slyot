@@ -16,7 +16,7 @@ img {
 /* Первый экран */
 
 .hero {
-    height: 65.7vw;
+    height: 66vw;
     position: relative;
     display: flex;
     justify-content: center;
@@ -35,7 +35,7 @@ img {
 }
 
 .hero h1 {
-    font-size: 18.5vw;
+    font-size: 19vw;
     font-weight: 700;
     line-height: 1.15;
 }
@@ -43,7 +43,7 @@ img {
 .hero p {
     font-size: 3vw;
     font-weight: 500;
-    margin-top: -1.2vw;
+    margin-top: -1vw;
 }
 
 /* Кольца первого экрана */
@@ -56,16 +56,16 @@ img {
 
 .ring-left-small,
 .ring-right-small {
-    top: 18.4vw;
-    width: 27.2vw;
-    height: 27.2vw;
+    top: 18vw;
+    width: 27vw;
+    height: 27vw;
 }
 
 .ring-left-medium,
 .ring-right-medium {
-    top: 8.2vw;
-    width: 48.6vw;
-    height: 48.6vw;
+    top: 8vw;
+    width: 49vw;
+    height: 49vw;
 }
 
 .ring-left-large,
@@ -76,19 +76,19 @@ img {
 }
 
 .ring-left-small {
-    left: 18.6vw;
+    left: 19vw;
 }
 
 .ring-right-small {
-    right: 18.6vw;
+    right: 19vw;
 }
 
 .ring-left-medium {
-    left: 7.6vw;
+    left: 8vw;
 }
 
 .ring-right-medium {
-    right: 7.6vw;
+    right: 8vw;
 }
 
 .ring-left-large {
@@ -105,53 +105,53 @@ img {
     position: absolute;
     background-color: #05241E;
     border: 0.18vw solid white;
-    border-radius: 0.71vw;
-    padding: 0.3vw 0.71vw;
+    border-radius: 0.7vw;
+    padding: 0.3vw 0.7vw;
     font-family: "Fira Mono", monospace;
-    font-size: 1.7vw;
+    font-size: 2vw;
     font-weight: 500;
     white-space: nowrap;
     z-index: 1;
 }
 
 .label-way {
-    top: 6.4vw;
-    left: 3.2vw;
+    top: 7vw;
+    left: 3vw;
 }
 
 .label-wpt {
-    top: 35.1vw;
-    left: 1.1vw;
+    top: 35vw;
+    left: 1vw;
 }
 
 .label-navigation {
-    top: 58.6vw;
-    left: 11.3vw;
+    top: 59vw;
+    left: 12vw;
 }
 
 .label-north {
-    top: 6.5vw;
-    left: 2.3vw;
+    top: 7vw;
+    left: 3vw;
 }
 
 .label-south {
-    top: 58.2vw;
+    top: 58vw;
     left: 47vw;
 }
 
 .label-hdop {
-    top: 17.9vw;
-    right: -1.3vw;
+    top: 18vw;
+    right: -2vw;
 }
 
 .label-no-fix {
-    top: 1.4vw;
-    left: 32.4vw;
+    top: 2vw;
+    left: 33vw;
 }
 
 .label-mp {
-    top: 56.5vw;
-    right: 11.3vw;
+    top: 57vw;
+    right: 12vw;
 }
 
 /* Стрелки */
@@ -161,35 +161,35 @@ img {
 }
 
 .arrows-left-small {
-    width: 3.1vw;
-    top: 12.3vw;
+    width: 3vw;
+    top: 12vw;
     left: -0.89vw;
 }
 
 .arrows-left-medium {
-    width: 8.3vw;
+    width: 8vw;
     top: -0.3vw;
-    left: 10.9vw;
+    left: 11vw;
 }
 
 .arrows-right-small {
-    width: 3.1vw;
-    top: -2.1vw;
-    right: 5.8vw;
+    width: 3vw;
+    top: -2vw;
+    right: 6vw;
     transform: scaleY(-1) rotate(-106deg);
 }
 
 .arrows-right-medium {
-    width: 8.3vw;
-    bottom: 1.2vw;
-    right: 7.7vw;
+    width: 8vw;
+    bottom: 1vw;
+    right: 8vw;
     transform: scaleY(-1) rotate(52deg);
 }
 
 /* Второй блок */
 
 .navigation {
-    padding-top: 2.7vw;
+    padding-top: 3vw;
 }
 
 .coordinates {
@@ -199,7 +199,7 @@ img {
 
 .coordinates img {
     display: block;
-    height: 8.3vw;
+    height: 9vw;
     width: auto;
     max-width: none;
 }
@@ -207,27 +207,27 @@ img {
 .navigation-content {
     display: flex;
     align-items: flex-start;
-    padding: 3.7vw 5.7vw 0;
+    padding: 4vw 6vw 0;
     justify-content: space-between;
 }
 
 .compass {
     position: relative;
-    width: 32.4vw;
-    height: 35.9vw;
+    width: 32vw;
+    height: 36vw;
     flex-shrink: 0;
 }
 
 .compass-base {
     position: absolute;
-    width: 26.1vw;
-    top: 3.6vw;
+    width: 26vw;
+    top: 4vw;
     left: 4vw;
 }
 
 .compass-arrow {
     position: absolute;
-    width: 32.4vw;
+    width: 32vw;
     top: 0.59vw;
     left: 0;
 }
@@ -235,61 +235,61 @@ img {
 .compass span {
     position: absolute;
     font-family: "Fira Mono", monospace;
-    font-size: 2.6vw;
+    font-size: 3vw;
     font-weight: 500;
     line-height: 1;
 }
 
 .north {
     top: 0;
-    left: 16.5vw;
+    left: 17vw;
 }
 
 .south {
-    top: 30.7vw;
-    left: 16.4vw;
+    top: 31vw;
+    left: 16vw;
 }
 
 .west {
-    top: 15.4vw;
-    left: 1.8vw;
+    top: 15vw;
+    left: 2vw;
 }
 
 .east {
-    top: 15.4vw;
-    left: 31.2vw;
+    top: 15vw;
+    left: 31vw;
 }
 
 .navigation-text {
     display: flex;
     flex-direction: column;
-    gap: 4.1vw;
-    width: 44.5vw;
+    gap: 4vw;
+    width: 45vw;
 }
 
 .navigation-row {
     display: flex;
     align-items: flex-start;
-    gap: 0.95vw;
+    gap: 1vw;
 }
 
 .navigation-row p {
-    width: 38.5vw;
-    font-size: 2.3vw;
-    line-height: 113.5%;
+    width: 39vw;
+    font-size: 2vw;
+    line-height: 114%;
     text-wrap: pretty;
 }
 
 .signal {
-    font-size: 2.1vw;
+    font-size: 2vw;
     font-weight: 700;
-    line-height: 113.5%;
+    line-height: 114%;
 }
 
 .dots {
     display: flex;
     flex-direction: column;
-    gap: 1.7vw;
+    gap: 2vw;
 }
 
 .dot {
@@ -308,26 +308,26 @@ img {
 /* Третий блок */
 
 .map {
-    padding: 4.5vw 3vw 0;
+    padding: 5vw 3vw 0;
 }
 
 .map-content {
     position: relative;
-    height: 40.4vw;
+    height: 40vw;
 }
 
 .labyrinth-walls {
     position: absolute;
-    width: 86.2vw;
+    width: 86vw;
     top: 0.7vw;
     left: 0.5vw;
 }
 
 .desktop-way {
     position: absolute;
-    width: 87.7vw;
-    top: 3.4vw;
-    left: 3.5vw;
+    width: 88vw;
+    top: 3vw;
+    left: 4vw;
 }
 
 .mobile-way,
@@ -337,16 +337,16 @@ img {
 
 .bird {
     position: absolute;
-    width: 6.8vw;
+    width: 7vw;
     top: 0;
     left: 0;
 }
 
 .star {
     position: absolute;
-    width: 7.5vw;
-    top: 14.3vw;
-    left: 86.9vw;
+    width: 8vw;
+    top: 14vw;
+    left: 87vw;
 }
 
 /* Четвертый блок */
@@ -355,7 +355,7 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    padding: 4vw 5vw 4vw 4.5vw;
+    padding: 4vw 5vw 4vw 5vw;
 }
 
 .flight-visual {
@@ -367,45 +367,45 @@ img {
 
 .birds-way {
     position: absolute;
-    width: 50.4vw;
-    top: 1.5vw;
-    left: 3.6vw;
+    width: 50vw;
+    top: 2vw;
+    left: 4vw;
 }
 
 .birds-circle {
     position: absolute;
-    width: 34.1vw;
-    top: 7.7vw;
-    left: 6.7vw;
+    width: 34vw;
+    top: 8vw;
+    left: 7vw;
 }
 
 .flight-signal {
     display: flex;
     flex-direction: column;
-    gap: 1.5vw;
+    gap: 2vw;
     padding-top: 18vw;
 }
 
 .flight-info {
-    width: 33.7vw;
-    margin-top: -1.5vw;
+    width: 34vw;
+    margin-top: -2vw;
 }
 
 .flight-coordinates {
-    font-size: 5.6vw;
+    font-size: 6vw;
     line-height: 144%;
 }
 
 .flight-coordinates img {
-    width: 2.2vw;
-    vertical-align: 2.3vw;
+    width: 2vw;
+    vertical-align: 3vw;
     margin: 0 0.3vw;
 }
 
 .flight-description {
-    font-size: 1.9vw;
-    line-height: 113.5%;
-    margin-top: 1.3vw;
+    font-size: 2vw;
+    line-height: 114%;
+    margin-top: 2vw;
     text-wrap: pretty;
 }
 
@@ -413,7 +413,7 @@ img {
 
 .panel {
     display: flex;
-    height: 52.8vw;
+    height: 53vw;
     border-top: 0.16vw solid white;
     border-bottom: 0.16vw solid white;
 }
@@ -424,18 +424,18 @@ img {
 }
 
 .panel-left {
-    width: 65.3%;
+    width: 65%;
     border-right: 0.16vw solid white;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 1.2vw 1.5vw 7.5vw 3.5vw;
+    padding: 1vw 2vw 8vw 4vw;
 }
 
 .panel-middle {
     display: flex;
     flex-direction: column;
-    width: 34.7%;
+    width: 35%;
     border-right: 0.16vw solid white;
     font-family: "Fira Mono", monospace;
     font-weight: 400;
@@ -449,10 +449,10 @@ img {
 
 .panel-human,
 .panel-scale {
-    height: 17.5%;
+    height: 18%;
     border-bottom: 0.16vw solid white;
-    padding: 1.2vw;
-    font-size: 1.5vw;
+    padding: 1vw;
+    font-size: 2vw;
 }
 
 .panel-human {
@@ -473,8 +473,8 @@ img {
     display: flex;
     justify-content: flex-end;
     align-items: flex-end;
-    padding: 1.5vw;
-    font-size: 2.2vw;
+    padding: 2vw;
+    font-size: 2vw;
     line-height: 125%;
     text-align: right;
 }
@@ -514,14 +514,14 @@ img {
 }
 
 .panel-question {
-    font-size: 3.5vw;
+    font-size: 4vw;
     font-weight: 500;
     line-height: 1;
 }
 
 .panel-bird img {
     grid-area: 1 / 1;
-    width: 29.4vw;
+    width: 30vw;
     max-height: 100%;
     object-fit: contain;
     align-self: center;
@@ -540,7 +540,7 @@ img {
 .panel-graph {
     display: flex;
     flex-direction: column;
-    margin-left: 2.8vw;
+    margin-left: 3vw;
     flex: 1;
     min-width: 0;
     border-left: 0.16vw solid white;
@@ -548,7 +548,7 @@ img {
 }
 
 .panel-graph p {
-    font-size: 1.5vw;
+    font-size: 2vw;
     padding: 0.6vw 0.8vw;
 }
 
@@ -562,7 +562,7 @@ img {
             currentColor 0,
             currentColor 0.06vw,
             transparent 0.06vw,
-            transparent 33.3%);
+            transparent 33%);
 }
 
 .panel-targets {
@@ -576,7 +576,7 @@ img {
 .target-row {
     display: flex;
     flex: 1;
-    font-size: 1.4vw;
+    font-size: 1vw;
     border-bottom: 0.16vw solid white;
 }
 
@@ -621,7 +621,7 @@ img {
 
 .panel-number {
     width: 41%;
-    padding: 1.5vw;
+    padding: 2vw;
 }
 
 /* Левая ячейка */
@@ -653,7 +653,7 @@ img {
     align-items: center;
     gap: 0.6vw;
     font-family: "Fira Mono", monospace;
-    font-size: 1.4vw;
+    font-size: 1vw;
 }
 
 .panel-bird-large .panel-value {
@@ -670,7 +670,7 @@ img {
 .scale-line {
     display: flex;
     align-items: center;
-    height: 2.2vw;
+    height: 2vw;
     border-left: 0.12vw solid currentColor;
     border-right: 0.12vw solid currentColor;
     background: linear-gradient(currentColor,
@@ -684,89 +684,89 @@ img {
 }
 
 .scale-mark {
-    height: 2.2vw;
-    width: 0.12vw;
+    height: 2vw;
+    width: 0.1vw;
     background-color: currentColor;
 }
 
 .scale-numbers {
     display: flex;
     justify-content: space-between;
-    font-size: 1.3vw;
+    font-size: 1vw;
 }
 
 .panel-intro .signal {
-    width: 4.2vw;
-    font-size: 1.9vw;
+    width: 4vw;
+    font-size: 2vw;
 }
 
 .panel-compass .compass {
-    width: 14.5vw;
-    height: 15.8vw;
+    width: 15vw;
+    height: 16vw;
 }
 
 .panel-compass .compass-base {
-    width: 11.7vw;
-    top: 1.6vw;
-    left: 1.8vw;
+    width: 12vw;
+    top: 2vw;
+    left: 2vw;
 }
 
 .panel-compass .compass-arrow {
-    width: 14.5vw;
+    width: 15vw;
     top: 0.3vw;
 }
 
 .panel-compass .compass span {
-    font-size: 1.2vw;
+    font-size: 1vw;
 }
 
 .panel-compass .north {
-    left: 7.4vw;
+    left: 7vw;
 }
 
 .panel-compass .south {
-    top: 13.7vw;
-    left: 7.4vw;
+    top: 14vw;
+    left: 7vw;
 }
 
 .panel-compass .west {
-    top: 6.9vw;
+    top: 7vw;
     left: 0.8vw;
 }
 
 .panel-compass .east {
-    top: 6.9vw;
+    top: 7vw;
     left: 14vw;
 }
 
 /* Шестой блок */
 
 .tracks {
-    padding-top: 2.7vw;
+    padding-top: 3vw;
 }
 
 .tracks-content {
     position: relative;
     height: 32vw;
     font-family: "Fira Mono", monospace;
-    font-size: 2.2vw;
+    font-size: 2vw;
     font-weight: 400;
 }
 
 .tracks-location {
     display: flex;
     align-items: flex-start;
-    gap: 1.9vw;
-    padding: 4.6vw 2vw 0;
+    gap: 2vw;
+    padding: 5vw 2vw 0;
 }
 
 .tracks-time {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 1.9vw;
+    gap: 2vw;
     margin-top: 11vw;
-    padding-right: 2.5vw;
+    padding-right: 3vw;
 }
 
 .steps {
@@ -777,7 +777,7 @@ img {
 
 .steps img {
     position: absolute;
-    width: 3.3vw;
+    width: 4vw;
     display: block;
 }
 
@@ -803,22 +803,22 @@ img {
 
 .steps img:nth-child(3) {
     left: 6vw;
-    top: -3.5vw;
+    top: -4vw;
 }
 
 .steps img:nth-child(4) {
-    left: 9.5vw;
-    top: -2.7vw;
+    left: 10vw;
+    top: -3vw;
 }
 
 .steps img:nth-child(5) {
-    left: 11.5vw;
-    top: -7.5vw;
+    left: 12vw;
+    top: -8vw;
 }
 
 .steps img:nth-child(6) {
-    left: 15.5vw;
-    top: -6.7vw;
+    left: 16vw;
+    top: -7vw;
 }
 
 .steps img:nth-child(7) {
@@ -833,7 +833,7 @@ img {
 
 .steps img:nth-child(9) {
     left: 25vw;
-    top: -13.2vw;
+    top: -13vw;
 }
 
 /* Седьмой блок */
@@ -847,7 +847,7 @@ img {
     display: flex;
     width: max-content;
     font-family: "Fira Mono", monospace;
-    font-size: 7.5vw;
+    font-size: 8vw;
     font-weight: 400;
 }
 

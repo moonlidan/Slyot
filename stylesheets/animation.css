@@ -1,0 +1,186 @@
+/* Первый блок */
+
+.ring-left-small,
+.ring-left-medium,
+.ring-left-large {
+    animation: rotation 14s linear infinite;
+}
+
+.ring-right-small,
+.ring-right-medium,
+.ring-right-large {
+    animation: rotation-back 14s linear infinite;
+}
+
+.ring-left-small .label,
+.ring-left-medium .label,
+.ring-left-large .label {
+    animation: rotation-back 14s linear infinite;
+}
+
+.ring-right-small .label,
+.ring-right-medium .label,
+.ring-right-large .label {
+    animation: rotation 14s linear infinite;
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotation-back {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(-360deg);
+    }
+}
+
+/* Бегущие координаты */
+
+.coordinates-line {
+    display: flex;
+    width: max-content;
+    animation: running-line 12s linear infinite;
+}
+
+.coordinates-line img {
+    flex-shrink: 0;
+}
+
+@keyframes running-line {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Ховер компаса */
+
+.navigation-content .compass-arrow {
+    transition: transform 1s;
+    transform-origin: 54% 47%;
+}
+
+.navigation-content .compass:hover .compass-arrow {
+    transform: rotate(90deg);
+}
+
+/* Ховер звезды */
+
+.star:hover {
+    animation: star-pulse 1s ease-in-out infinite;
+}
+
+@keyframes star-pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+
+/* Птич ищет дорогу */
+
+.map-scroll {
+    view-timeline: --map block;
+}
+
+.map-scroll::after {
+    content: "";
+    display: block;
+    height: 150vh;
+}
+
+.map-stage {
+    position: sticky;
+    top: 0;
+}
+
+.map .bird {
+    animation: bird-move 1s linear both;
+    animation-timeline: --map;
+    animation-range: cover 100vh cover 250vh;
+}
+
+@media (max-width: 475px) {
+    .map .bird {
+        animation-name: bird-mobile;
+    }
+}
+
+@keyframes bird-move {
+    0% { left: 0; top: 0; }
+    2% { left: 11vw; top: 1vw; }
+    4% { left: 11vw; top: 7vw; }
+    6% { left: 1vw; top: 7vw; }
+    8% { left: 1vw; top: 12vw; }
+    12% { left: 19vw; top: 12vw; }
+    14% { left: 19vw; top: 18vw; }
+    18% { left: 10vw; top: 18vw; }
+    20% { left: 10vw; top: 35vw; }
+    28% { left: 37vw; top: 35vw; }
+    30% { left: 37vw; top: 29vw; }
+    34% { left: 19vw; top: 29vw; }
+    36% { left: 19vw; top: 23vw; }
+    40% { left: 37vw; top: 23vw; }
+    42% { left: 37vw; top: 18vw; }
+    46% { left: 27vw; top: 18vw; }
+    50% { left: 27vw; top: 1vw; }
+    56% { left: 53vw; top: 1vw; }
+    64% { left: 53vw; top: 29vw; }
+    66% { left: 70vw; top: 29vw; }
+    68% { left: 70vw; top: 35vw; }
+    72% { left: 88vw; top: 35vw; }
+    74% { left: 88vw; top: 29vw; }
+    76% { left: 79vw; top: 29vw; }
+    78% { left: 79vw; top: 23vw; }
+    80% { left: 70vw; top: 23vw; }
+    84% { left: 70vw; top: 12vw; }
+    86% { left: 61vw; top: 12vw; }
+    90% { left: 61vw; top: 1vw; }
+    92% { left: 70vw; top: 1vw; }
+    94% { left: 70vw; top: 7vw; }
+    98% { left: 88vw; top: 7vw; }
+    100% { left: 88vw; top: 15vw; }
+}
+
+
+/* Путь птича на телефоне */
+
+@keyframes bird-mobile {
+    0% { left: 0; top: 1vw; }
+    6% { left: 20vw; top: 3vw; }
+    8% { left: 20vw; top: 12vw; }
+    14% { left: 5vw; top: 12vw; }
+    16% { left: 5vw; top: 21vw; }
+    24% { left: 33vw; top: 21vw; }
+    26% { left: 33vw; top: 29vw; }
+    30% { left: 19vw; top: 29vw; }
+    38% { left: 19vw; top: 56vw; }
+    50% { left: 60vw; top: 56vw; }
+    52% { left: 60vw; top: 46vw; }
+    60% { left: 33vw; top: 46vw; }
+    64% { left: 33vw; top: 37vw; }
+    70% { left: 60vw; top: 37vw; }
+    74% { left: 60vw; top: 29vw; }
+    78% { left: 46vw; top: 29vw; }
+    84% { left: 46vw; top: 2vw; }
+    94% { left: 79vw; top: 2vw; }
+    96% { left: 79vw; top: 10vw; }
+    100% { left: 77vw; top: 23vw; }
+}
