@@ -1,9 +1,3 @@
-/* комп */
-
-@media (max-width: 1280px) {
-
-}
-
 /* айпад */
 
 @media (max-width: 1024px) {
@@ -15,6 +9,10 @@
         grid-template-columns: 43% 34% 23%;
         grid-template-rows: 24vw 4vw 24vw 3vw 15vw;
         height: auto;
+    }
+
+    .panel:has(.panel-left:hover) .panel-number {
+        color: #05241E;
     }
 
     .panel-main,
@@ -41,6 +39,10 @@
     .panel-bird img {
         width: 44vw;
         transform: translateY(-2vw);
+    }
+
+    .panel-bird:hover img {
+        transform: translateY(-2vw) scaleX(-1);
     }
 
     .panel-bird-header .panel-value {
@@ -83,14 +85,7 @@
     }
 
     .graph-area {
-        border-top: 0.12vw solid white;
-        background: repeating-linear-gradient(
-            to bottom,
-            currentColor 0,
-            currentColor 0.1vw,
-            transparent 0.1vw,
-            transparent 33%
-        );
+        border-top: 0.12vw solid currentColor;
     }
 
     .panel-targets {
@@ -122,6 +117,7 @@
         border-bottom: none;
         border-right: 0.16vw solid white;
     }
+
     .scale-line,
     .scale-mark {
         height: 3vw;
@@ -199,8 +195,6 @@
         padding: 1vw;
     }
 
-    /* Кольца */
-
     .ring {
         border-width: 0.2vw;
     }
@@ -253,8 +247,6 @@
         right: 30vw;
     }
 
-    /* Внутренние кольца */
-
     .ring-left-small::after,
     .ring-right-small::after {
         content: "";
@@ -266,8 +258,6 @@
         border: 0.2vw solid white;
         border-radius: 50%;
     }
-
-    /* Навигационные боксы */
 
     .label {
         font-size: 2vw;
@@ -317,8 +307,6 @@
         left: 1vw;
         right: auto;
     }
-
-    /* Стрелки */
 
     .arrows-left-small {
         width: 4vw;
@@ -561,6 +549,14 @@
         grid-template-rows: 16vw 16vw 26vw 33vw 55vw 42vw 53vw;
     }
 
+    .panel:has(.panel-left:hover) .panel-number {
+        color: white;
+    }
+
+    .panel-number:hover {
+        color: #05241E;
+    }
+
     .panel-left {
         height: 100%;
         grid-column: 1 / 3;
@@ -667,6 +663,10 @@
         width: 86vw;
         margin: 0 auto;
         transform: none;
+    }
+
+    .panel-bird:hover img {
+        transform: scaleX(-1);
     }
 
     .panel-bird-header .panel-value {

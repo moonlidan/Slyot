@@ -114,7 +114,8 @@ img {
     z-index: 1;
 }
 
-.label-way {
+.label-way,
+.label-north {
     top: 7vw;
     left: 3vw;
 }
@@ -127,11 +128,6 @@ img {
 .label-navigation {
     top: 59vw;
     left: 12vw;
-}
-
-.label-north {
-    top: 7vw;
-    left: 3vw;
 }
 
 .label-south {
@@ -277,7 +273,6 @@ img {
     width: 39vw;
     font-size: 2vw;
     line-height: 114%;
-    text-wrap: pretty;
 }
 
 .signal {
@@ -321,6 +316,11 @@ img {
     width: 86vw;
     top: 0.7vw;
     left: 0.5vw;
+}
+
+.desktop-way,
+.mobile-way {
+    opacity: 0.6;
 }
 
 .desktop-way {
@@ -406,7 +406,6 @@ img {
     font-size: 2vw;
     line-height: 114%;
     margin-top: 2vw;
-    text-wrap: pretty;
 }
 
 /* Пятый блок */
@@ -558,11 +557,18 @@ img {
     display: flex;
     align-items: center;
     overflow: hidden;
-    background: repeating-linear-gradient(to bottom,
-            currentColor 0,
-            currentColor 0.06vw,
-            transparent 0.06vw,
-            transparent 33%);
+    position: relative;
+    border-top: 1px solid currentColor;
+}
+
+.graph-area::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 33%;
+    top: 33%;
+    border-top: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
 }
 
 .panel-targets {
@@ -635,7 +641,6 @@ img {
 .panel-description {
     font-size: 2vw;
     line-height: 126%;
-    text-wrap: pretty;
 }
 
 .panel-bird-large {
@@ -696,8 +701,7 @@ img {
 }
 
 .panel-intro .signal {
-    width: 4vw;
-    font-size: 2vw;
+    white-space: nowrap;
 }
 
 .panel-compass .compass {
@@ -855,4 +859,3 @@ img {
     white-space: nowrap;
     padding-right: 4vw;
 }
-

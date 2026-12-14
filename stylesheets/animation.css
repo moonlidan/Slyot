@@ -9,13 +9,13 @@
 .ring-right-small,
 .ring-right-medium,
 .ring-right-large {
-    animation: rotation-back 14s linear infinite;
+    animation: rotation 14s linear infinite reverse;
 }
 
 .ring-left-small .label,
 .ring-left-medium .label,
 .ring-left-large .label {
-    animation: rotation-back 14s linear infinite;
+    animation: rotation 14s linear infinite reverse;
 }
 
 .ring-right-small .label,
@@ -31,16 +31,6 @@
 
     100% {
         transform: rotate(360deg);
-    }
-}
-
-@keyframes rotation-back {
-    0% {
-        transform: rotate(0deg);
-    }
-
-    100% {
-        transform: rotate(-360deg);
     }
 }
 
@@ -84,7 +74,9 @@
 }
 
 @keyframes star-pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: scale(1);
     }
 
@@ -111,6 +103,8 @@
     top: 0;
 }
 
+
+
 .map .bird {
     animation: bird-move 1s linear both;
     animation-timeline: --map;
@@ -124,63 +118,731 @@
 }
 
 @keyframes bird-move {
-    0% { left: 0; top: 0; }
-    2% { left: 11vw; top: 1vw; }
-    4% { left: 11vw; top: 7vw; }
-    6% { left: 1vw; top: 7vw; }
-    8% { left: 1vw; top: 12vw; }
-    12% { left: 19vw; top: 12vw; }
-    14% { left: 19vw; top: 18vw; }
-    18% { left: 10vw; top: 18vw; }
-    20% { left: 10vw; top: 35vw; }
-    28% { left: 37vw; top: 35vw; }
-    30% { left: 37vw; top: 29vw; }
-    34% { left: 19vw; top: 29vw; }
-    36% { left: 19vw; top: 23vw; }
-    40% { left: 37vw; top: 23vw; }
-    42% { left: 37vw; top: 18vw; }
-    46% { left: 27vw; top: 18vw; }
-    50% { left: 27vw; top: 1vw; }
-    56% { left: 53vw; top: 1vw; }
-    64% { left: 53vw; top: 29vw; }
-    66% { left: 70vw; top: 29vw; }
-    68% { left: 70vw; top: 35vw; }
-    72% { left: 88vw; top: 35vw; }
-    74% { left: 88vw; top: 29vw; }
-    76% { left: 79vw; top: 29vw; }
-    78% { left: 79vw; top: 23vw; }
-    80% { left: 70vw; top: 23vw; }
-    84% { left: 70vw; top: 12vw; }
-    86% { left: 61vw; top: 12vw; }
-    90% { left: 61vw; top: 1vw; }
-    92% { left: 70vw; top: 1vw; }
-    94% { left: 70vw; top: 7vw; }
-    98% { left: 88vw; top: 7vw; }
-    100% { left: 88vw; top: 15vw; }
+    0% {
+        left: 0;
+        top: 0;
+    }
+
+    2% {
+        left: 11vw;
+        top: 1vw;
+    }
+
+    4% {
+        left: 11vw;
+        top: 7vw;
+    }
+
+    6% {
+        left: 1vw;
+        top: 7vw;
+    }
+
+    8% {
+        left: 1vw;
+        top: 12vw;
+    }
+
+    12% {
+        left: 19vw;
+        top: 12vw;
+    }
+
+    14% {
+        left: 19vw;
+        top: 18vw;
+    }
+
+    18% {
+        left: 10vw;
+        top: 18vw;
+    }
+
+    20% {
+        left: 10vw;
+        top: 35vw;
+    }
+
+    28% {
+        left: 37vw;
+        top: 35vw;
+    }
+
+    30% {
+        left: 37vw;
+        top: 29vw;
+    }
+
+    34% {
+        left: 19vw;
+        top: 29vw;
+    }
+
+    36% {
+        left: 19vw;
+        top: 23vw;
+    }
+
+    40% {
+        left: 37vw;
+        top: 23vw;
+    }
+
+    42% {
+        left: 37vw;
+        top: 18vw;
+    }
+
+    46% {
+        left: 27vw;
+        top: 18vw;
+    }
+
+    50% {
+        left: 27vw;
+        top: 1vw;
+    }
+
+    56% {
+        left: 53vw;
+        top: 1vw;
+    }
+
+    64% {
+        left: 53vw;
+        top: 29vw;
+    }
+
+    66% {
+        left: 70vw;
+        top: 29vw;
+    }
+
+    68% {
+        left: 70vw;
+        top: 35vw;
+    }
+
+    72% {
+        left: 88vw;
+        top: 35vw;
+    }
+
+    74% {
+        left: 88vw;
+        top: 29vw;
+    }
+
+    76% {
+        left: 79vw;
+        top: 29vw;
+    }
+
+    78% {
+        left: 79vw;
+        top: 23vw;
+    }
+
+    80% {
+        left: 70vw;
+        top: 23vw;
+    }
+
+    84% {
+        left: 70vw;
+        top: 12vw;
+    }
+
+    86% {
+        left: 61vw;
+        top: 12vw;
+    }
+
+    90% {
+        left: 61vw;
+        top: 1vw;
+    }
+
+    92% {
+        left: 70vw;
+        top: 1vw;
+    }
+
+    94% {
+        left: 70vw;
+        top: 7vw;
+    }
+
+    98% {
+        left: 88vw;
+        top: 7vw;
+    }
+
+    100% {
+        left: 88vw;
+        top: 15vw;
+    }
 }
 
 
 /* Путь птича на телефоне */
 
 @keyframes bird-mobile {
-    0% { left: 0; top: 1vw; }
-    6% { left: 20vw; top: 3vw; }
-    8% { left: 20vw; top: 12vw; }
-    14% { left: 5vw; top: 12vw; }
-    16% { left: 5vw; top: 21vw; }
-    24% { left: 33vw; top: 21vw; }
-    26% { left: 33vw; top: 29vw; }
-    30% { left: 19vw; top: 29vw; }
-    38% { left: 19vw; top: 56vw; }
-    50% { left: 60vw; top: 56vw; }
-    52% { left: 60vw; top: 46vw; }
-    60% { left: 33vw; top: 46vw; }
-    64% { left: 33vw; top: 37vw; }
-    70% { left: 60vw; top: 37vw; }
-    74% { left: 60vw; top: 29vw; }
-    78% { left: 46vw; top: 29vw; }
-    84% { left: 46vw; top: 2vw; }
-    94% { left: 79vw; top: 2vw; }
-    96% { left: 79vw; top: 10vw; }
-    100% { left: 77vw; top: 23vw; }
+    0% {
+        left: 0;
+        top: 1vw;
+    }
+
+    6% {
+        left: 20vw;
+        top: 3vw;
+    }
+
+    8% {
+        left: 20vw;
+        top: 12vw;
+    }
+
+    14% {
+        left: 5vw;
+        top: 12vw;
+    }
+
+    16% {
+        left: 5vw;
+        top: 21vw;
+    }
+
+    24% {
+        left: 33vw;
+        top: 21vw;
+    }
+
+    26% {
+        left: 33vw;
+        top: 29vw;
+    }
+
+    30% {
+        left: 19vw;
+        top: 29vw;
+    }
+
+    38% {
+        left: 19vw;
+        top: 56vw;
+    }
+
+    50% {
+        left: 60vw;
+        top: 56vw;
+    }
+
+    52% {
+        left: 60vw;
+        top: 46vw;
+    }
+
+    60% {
+        left: 33vw;
+        top: 46vw;
+    }
+
+    64% {
+        left: 33vw;
+        top: 37vw;
+    }
+
+    70% {
+        left: 60vw;
+        top: 37vw;
+    }
+
+    74% {
+        left: 60vw;
+        top: 29vw;
+    }
+
+    78% {
+        left: 46vw;
+        top: 29vw;
+    }
+
+    84% {
+        left: 46vw;
+        top: 2vw;
+    }
+
+    94% {
+        left: 79vw;
+        top: 2vw;
+    }
+
+    96% {
+        left: 79vw;
+        top: 10vw;
+    }
+
+    100% {
+        left: 77vw;
+        top: 23vw;
+    }
+}
+
+/* Птицы кружатся */
+
+.birds-circle {
+    animation: rotation 20s linear infinite reverse;
+}
+
+/* Навигатор барахлит */
+
+.glitch {
+    position: relative;
+    animation: letter-hide 1s steps(1) infinite;
+}
+
+.glitch::after {
+    content: "?";
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: white;
+    opacity: 0;
+    animation: question-show 1s steps(1) infinite;
+}
+
+.delay-1,
+.delay-1::after {
+    animation-delay: 250ms;
+}
+
+.delay-2,
+.delay-2::after {
+    animation-delay: 500ms;
+}
+
+.delay-3,
+.delay-3::after {
+    animation-delay: 750ms;
+}
+
+@keyframes letter-hide {
+
+    0%,
+    100% {
+        color: inherit;
+    }
+
+    50% {
+        color: transparent;
+    }
+}
+
+@keyframes question-show {
+
+    0%,
+    100% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* Навигатор реагирует */
+
+.panel-human,
+.panel-scale,
+.panel-position,
+.target-row,
+.panel-compass,
+.panel-graph,
+.panel-left,
+.panel-number,
+.panel-bird {
+    transition: background-color 300ms, color 300ms;
+}
+
+.panel-middle:has(.panel-human:hover, .panel-scale:hover) .panel-human,
+.panel-middle:has(.panel-human:hover, .panel-scale:hover) .panel-scale,
+.panel-position:hover,
+.target-row:hover,
+.panel-compass:hover,
+.panel-graph:hover,
+.panel-left:hover,
+.panel-number:hover,
+.panel-bird:hover {
+    background-color: white;
+    color: #05241E;
+}
+
+/* Бегают цифры */
+
+.target-row span:last-child::after {
+    content: "312";
+    animation: numbers 1s steps(1) infinite;
+}
+
+.target-row:nth-of-type(2) span::after {
+    animation-delay: -250ms;
+}
+
+.target-row:nth-of-type(3) span::after {
+    animation-delay: -500ms;
+}
+
+.target-row:nth-of-type(4) span::after {
+    animation-delay: -750ms;
+}
+
+@keyframes numbers {
+
+    0%,
+    100% {
+        content: "312";
+    }
+
+    25% {
+        content: "148";
+    }
+
+    50% {
+        content: "892";
+    }
+
+    75% {
+        content: "779";
+    }
+}
+
+/* Шкала ездит */
+
+.scale-fill {
+    animation: scale-move 4s ease-in-out infinite;
+}
+
+@keyframes scale-move {
+
+    0%,
+    100% {
+        width: 20%;
+    }
+
+    50% {
+        width: 80%;
+    }
+}
+
+/* Компас крутится */
+
+.panel-compass .compass-arrow {
+    top: 0.5vw;
+    transform-origin: 54% 47%;
+    transition: transform 1s;
+}
+
+.panel-compass:hover .compass-base {
+    content: url("../images/compass-base_green.svg");
+}
+
+.panel-compass:hover .compass-arrow {
+    content: url("../images/compass-arrow_green.svg");
+    transform: rotate(90deg);
+}
+
+/* Провода меняют цвет */
+
+.panel-scheme {
+    transition: background-color 300ms;
+}
+
+.panel-scheme:hover {
+    background-color: white;
+}
+
+.panel-scheme:hover img {
+    content: url("../images/provoda_green.svg");
+}
+
+/* Аналайзер работает */
+
+.panel-graph img {
+    transform-origin: bottom;
+    animation: analyzer-move 1500ms linear infinite alternate;
+}
+
+.panel-graph:hover img {
+    content: url("../images/line_analizer_green.svg");
+}
+
+@keyframes analyzer-move {
+    from {
+        transform: scaleY(0.3);
+    }
+
+    to {
+        transform: scaleY(1.3);
+    }
+}
+
+/* Большая птица и координаты */
+
+.panel-left:hover img {
+    content: url("../images/bird_green.svg");
+}
+
+.panel-left:hover .glitch::after {
+    color: #05241E;
+}
+
+/* Птич разворачивается */
+
+.panel-bird img {
+    transition: transform 500ms;
+}
+
+.panel-bird:hover img {
+    content: url("../images/bird_go_away_green.svg");
+    transform: scaleX(-1);
+}
+
+/* Нина бежит */
+
+.footer-line {
+    animation: running-line 12s linear infinite reverse;
+}
+
+/* Птич топает */
+.steps img {
+    animation: step-1 5s steps(1) infinite;
+}
+
+.steps img:nth-of-type(2) {
+    animation-name: step-2;
+}
+
+.steps img:nth-of-type(3) {
+    animation-name: step-3;
+}
+
+.steps img:nth-of-type(4) {
+    animation-name: step-4;
+}
+
+.steps img:nth-of-type(5) {
+    animation-name: step-5;
+}
+
+.steps img:nth-of-type(6) {
+    animation-name: step-6;
+}
+
+.steps img:nth-of-type(7) {
+    animation-name: step-7;
+}
+
+.steps img:nth-of-type(8) {
+    animation-name: step-8;
+}
+
+.steps img:nth-of-type(9) {
+    animation-name: step-9;
+}
+
+@keyframes step-1 {
+    0% {
+        opacity: 0;
+    }
+
+    10%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-2 {
+    0% {
+        opacity: 0;
+    }
+
+    20%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-3 {
+    0% {
+        opacity: 0;
+    }
+
+    30%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-4 {
+    0% {
+        opacity: 0;
+    }
+
+    40%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-5 {
+    0% {
+        opacity: 0;
+    }
+
+    50%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-6 {
+    0% {
+        opacity: 0;
+    }
+
+    60%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-7 {
+    0% {
+        opacity: 0;
+    }
+
+    70%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-8 {
+    0% {
+        opacity: 0;
+    }
+
+    80%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes step-9 {
+    0% {
+        opacity: 0;
+    }
+
+    90%,
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Координаты меняются */
+
+.lat::after {
+    content: "44°27'37.576 N";
+    animation: latitude 2s steps(1) infinite;
+}
+
+.lon::after {
+    content: "110°49'42.157 W";
+    animation: longitude 2s steps(1) infinite;
+}
+
+@keyframes latitude {
+
+    0%,
+    100% {
+        content: "44°27'37.576 N";
+    }
+
+    25% {
+        content: "44°28'42.183 N";
+    }
+
+    50% {
+        content: "44°29'15.692 N";
+    }
+
+    75% {
+        content: "44°26'53.827 N";
+    }
+}
+
+@keyframes longitude {
+
+    0%,
+    100% {
+        content: "110°49'42.157 W";
+    }
+
+    25% {
+        content: "110°48'36.294 W";
+    }
+
+    50% {
+        content: "110°51'18.732 W";
+    }
+
+    75% {
+        content: "110°47'25.816 W";
+    }
+}
+
+
+/* Время сбилось */
+
+.time::after {
+    content: "21:13:33";
+    animation: time-change 2s steps(1) infinite;
+}
+
+@keyframes time-change {
+
+    0%,
+    100% {
+        content: "21:13:33";
+    }
+
+    25% {
+        content: "18:42:15";
+    }
+
+    50% {
+        content: "03:27:48";
+    }
+
+    75% {
+        content: "12:56:21";
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .map-stage {
+        position: static;
+    }
+
+    .map-scroll::after {
+        display: none;
+    }
 }
