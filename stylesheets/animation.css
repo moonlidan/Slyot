@@ -88,32 +88,32 @@
 
 /* Птич ищет дорогу */
 
-.map-scroll {
-    view-timeline: --map block;
-}
+@supports (animation-timeline: view()) {
+    .map-scroll {
+        view-timeline: --map block;
+    }
 
-.map-scroll::after {
-    content: "";
-    display: block;
-    height: 150vh;
-}
+    .map-scroll::after {
+        content: "";
+        display: block;
+        height: 150vh;
+    }
 
-.map-stage {
-    position: sticky;
-    top: 0;
-}
+    .map-stage {
+        position: sticky;
+        top: 0;
+    }
 
-
-
-.map .bird {
-    animation: bird-move 1s linear both;
-    animation-timeline: --map;
-    animation-range: cover 100vh cover 250vh;
-}
-
-@media (max-width: 475px) {
     .map .bird {
-        animation-name: bird-mobile;
+        animation: bird-move 1s linear both;
+        animation-timeline: --map;
+        animation-range: cover 100vh cover 250vh;
+    }
+
+    @media (max-width: 475px) {
+        .map .bird {
+            animation-name: bird-mobile;
+        }
     }
 }
 
@@ -285,7 +285,7 @@
 }
 
 
-/* Путь птича на телефоне */
+/* Координаты птича для мобильной версии лабиринта */
 
 @keyframes bird-mobile {
     0% {
