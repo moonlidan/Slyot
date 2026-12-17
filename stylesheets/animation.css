@@ -1,27 +1,20 @@
-/* Первый блок */
-
+/* Подписи вращаются в обратную сторону, чтобы текст оставался прямым */
 .ring-left-small,
 .ring-left-medium,
-.ring-left-large {
+.ring-left-large,
+.ring-right-small .label,
+.ring-right-medium .label,
+.ring-right-large .label {
     animation: rotation 14s linear infinite;
 }
 
 .ring-right-small,
 .ring-right-medium,
-.ring-right-large {
-    animation: rotation 14s linear infinite reverse;
-}
-
+.ring-right-large,
 .ring-left-small .label,
 .ring-left-medium .label,
 .ring-left-large .label {
     animation: rotation 14s linear infinite reverse;
-}
-
-.ring-right-small .label,
-.ring-right-medium .label,
-.ring-right-large .label {
-    animation: rotation 14s linear infinite;
 }
 
 @keyframes rotation {
@@ -33,8 +26,6 @@
         transform: rotate(360deg);
     }
 }
-
-/* Бегущие координаты */
 
 .coordinates-line {
     display: flex;
@@ -56,8 +47,6 @@
     }
 }
 
-/* Ховер компаса */
-
 .navigation-content .compass-arrow {
     transition: transform 1s;
     transform-origin: 54% 47%;
@@ -66,8 +55,6 @@
 .navigation-content .compass:hover .compass-arrow {
     transform: rotate(90deg);
 }
-
-/* Ховер звезды */
 
 .star:hover {
     animation: star-pulse 1s ease-in-out infinite;
@@ -85,8 +72,9 @@
     }
 }
 
-
-/* Птич ищет дорогу */
+/* ИИ: ChatGPT помог реализовать движение птицы
+по лабиринту при прокрутке страницы.
+Запись №1 в README */
 
 @supports (animation-timeline: view()) {
     .map-scroll {
@@ -96,7 +84,7 @@
     .map-scroll::after {
         content: "";
         display: block;
-        height: 150vh;
+        height: 190vh;
     }
 
     .map-stage {
@@ -107,7 +95,7 @@
     .map .bird {
         animation: bird-move 1s linear both;
         animation-timeline: --map;
-        animation-range: cover 100vh cover 250vh;
+        animation-range: cover 100vh cover 290vh;
     }
 
     @media (max-width: 475px) {
@@ -284,8 +272,7 @@
     }
 }
 
-
-/* Координаты птича для мобильной версии лабиринта */
+/* Координаты птицы для мобильной версии лабиринта */
 
 @keyframes bird-mobile {
     0% {
@@ -389,13 +376,13 @@
     }
 }
 
-/* Птицы кружатся */
-
 .birds-circle {
     animation: rotation 20s linear infinite reverse;
 }
 
-/* Навигатор барахлит */
+.birds-circle:hover {
+    animation-play-state: paused;
+}
 
 .glitch {
     position: relative;
@@ -451,13 +438,12 @@
     }
 }
 
-/* Навигатор реагирует */
-
 .panel-human,
 .panel-scale,
 .panel-position,
 .target-row,
 .panel-compass,
+.panel-scheme,
 .panel-graph,
 .panel-left,
 .panel-number,
@@ -465,11 +451,12 @@
     transition: background-color 300ms, color 300ms;
 }
 
-.panel-middle:has(.panel-human:hover, .panel-scale:hover) .panel-human,
-.panel-middle:has(.panel-human:hover, .panel-scale:hover) .panel-scale,
+.panel-group:hover .panel-human,
+.panel-group:hover .panel-scale,
 .panel-position:hover,
 .target-row:hover,
 .panel-compass:hover,
+.panel-scheme:hover,
 .panel-graph:hover,
 .panel-left:hover,
 .panel-number:hover,
@@ -478,22 +465,20 @@
     color: #05241E;
 }
 
-/* Бегают цифры */
-
-.target-row span:last-child::after {
+.target-row span:nth-child(2)::after {
     content: "312";
     animation: numbers 1s steps(1) infinite;
 }
 
-.target-row:nth-of-type(2) span::after {
+.target-row:nth-child(2) span::after {
     animation-delay: -250ms;
 }
 
-.target-row:nth-of-type(3) span::after {
+.target-row:nth-child(3) span::after {
     animation-delay: -500ms;
 }
 
-.target-row:nth-of-type(4) span::after {
+.target-row:nth-child(4) span::after {
     animation-delay: -750ms;
 }
 
@@ -517,8 +502,6 @@
     }
 }
 
-/* Шкала ездит */
-
 .scale-fill {
     animation: scale-move 4s ease-in-out infinite;
 }
@@ -535,11 +518,8 @@
     }
 }
 
-/* Компас крутится */
-
 .panel-compass .compass-arrow {
-    top: 0.5vw;
-    transform-origin: 54% 47%;
+    transform-origin: 53% 47%;
     transition: transform 1s;
 }
 
@@ -552,21 +532,9 @@
     transform: rotate(90deg);
 }
 
-/* Провода меняют цвет */
-
-.panel-scheme {
-    transition: background-color 300ms;
-}
-
-.panel-scheme:hover {
-    background-color: white;
-}
-
 .panel-scheme:hover img {
     content: url("../images/provoda_green.svg");
 }
-
-/* Аналайзер работает */
 
 .panel-graph img {
     transform-origin: bottom;
@@ -587,8 +555,6 @@
     }
 }
 
-/* Большая птица и координаты */
-
 .panel-left:hover img {
     content: url("../images/bird_green.svg");
 }
@@ -596,8 +562,6 @@
 .panel-left:hover .glitch::after {
     color: #05241E;
 }
-
-/* Птич разворачивается */
 
 .panel-bird img {
     transition: transform 500ms;
@@ -608,56 +572,53 @@
     transform: scaleX(-1);
 }
 
-/* Нина бежит */
-
 .footer-line {
     animation: running-line 12s linear infinite reverse;
 }
 
-/* Птич топает */
 .steps img {
     animation: step-1 5s steps(1) infinite;
 }
 
-.steps img:nth-of-type(2) {
+.steps img:nth-child(2) {
     animation-name: step-2;
 }
 
-.steps img:nth-of-type(3) {
+.steps img:nth-child(3) {
     animation-name: step-3;
 }
 
-.steps img:nth-of-type(4) {
+.steps img:nth-child(4) {
     animation-name: step-4;
 }
 
-.steps img:nth-of-type(5) {
+.steps img:nth-child(5) {
     animation-name: step-5;
 }
 
-.steps img:nth-of-type(6) {
+.steps img:nth-child(6) {
     animation-name: step-6;
 }
 
-.steps img:nth-of-type(7) {
+.steps img:nth-child(7) {
     animation-name: step-7;
 }
 
-.steps img:nth-of-type(8) {
+.steps img:nth-child(8) {
     animation-name: step-8;
 }
 
-.steps img:nth-of-type(9) {
+.steps img:nth-child(9) {
     animation-name: step-9;
 }
 
+/* Следы появляются по очереди и остаются до конца общего цикла */
 @keyframes step-1 {
     0% {
         opacity: 0;
     }
 
-    10%,
-    100% {
+    10% {
         opacity: 1;
     }
 }
@@ -667,8 +628,7 @@
         opacity: 0;
     }
 
-    20%,
-    100% {
+    20% {
         opacity: 1;
     }
 }
@@ -678,8 +638,7 @@
         opacity: 0;
     }
 
-    30%,
-    100% {
+    30% {
         opacity: 1;
     }
 }
@@ -689,8 +648,7 @@
         opacity: 0;
     }
 
-    40%,
-    100% {
+    40% {
         opacity: 1;
     }
 }
@@ -700,8 +658,7 @@
         opacity: 0;
     }
 
-    50%,
-    100% {
+    50% {
         opacity: 1;
     }
 }
@@ -711,8 +668,7 @@
         opacity: 0;
     }
 
-    60%,
-    100% {
+    60% {
         opacity: 1;
     }
 }
@@ -722,8 +678,7 @@
         opacity: 0;
     }
 
-    70%,
-    100% {
+    70% {
         opacity: 1;
     }
 }
@@ -733,8 +688,7 @@
         opacity: 0;
     }
 
-    80%,
-    100% {
+    80% {
         opacity: 1;
     }
 }
@@ -744,13 +698,10 @@
         opacity: 0;
     }
 
-    90%,
-    100% {
+    90% {
         opacity: 1;
     }
 }
-
-/* Координаты меняются */
 
 .lat::after {
     content: "44°27'37.576 N";
@@ -801,9 +752,6 @@
         content: "110°47'25.816 W";
     }
 }
-
-
-/* Время сбилось */
 
 .time::after {
     content: "21:13:33";

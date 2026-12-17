@@ -11,10 +11,6 @@
         height: auto;
     }
 
-    .panel:has(.panel-left:hover) .panel-number {
-        color: #05241E;
-    }
-
     .panel-main,
     .panel-middle,
     .panel-right,
@@ -23,15 +19,16 @@
     }
 
     .panel-left {
-        grid-column: 1 / 2;
+        position: relative;
+        grid-column: 1;
         grid-row: 1 / 4;
         width: 100%;
-        padding: 2vw 2vw 5vw 2vw;
+        padding: 2vw 2vw 5vw;
     }
 
     .panel-bird {
         grid-column: 2 / 4;
-        grid-row: 1 / 2;
+        grid-row: 1;
         height: 100%;
         border-bottom: none;
     }
@@ -50,17 +47,12 @@
         margin-top: 1vw;
     }
 
-    .panel-question {
-        font-size: 4vw;
-    }
-
     .panel-position {
         grid-column: 2 / 4;
-        grid-row: 2 / 3;
+        grid-row: 2;
         height: 100%;
         padding: 0 2vw;
         align-items: center;
-        font-size: 2vw;
     }
 
     .panel-position br {
@@ -69,7 +61,7 @@
 
     .panel-data {
         grid-column: 2 / 4;
-        grid-row: 3 / 4;
+        grid-row: 3;
         height: 100%;
         border-bottom: none;
     }
@@ -80,7 +72,6 @@
     }
 
     .panel-graph p {
-        font-size: 2vw;
         padding: 1vw 2vw 2vw;
     }
 
@@ -96,26 +87,24 @@
         font-size: 2vw;
     }
 
-    .panel-human {
-        grid-column: 2 / 3;
-        grid-row: 4 / 5;
+    .panel-human,
+    .panel-scale {
+        grid-column: 2;
         height: 100%;
-        padding: 0.5vw 3vw 0;
-        font-size: 2vw;
         border-bottom: none;
         border-right: 0.16vw solid white;
+    }
+
+    .panel-human {
+        grid-row: 4;
+        padding: 0.5vw 3vw 0;
         border-top: 0.16vw solid white;
     }
 
     .panel-scale {
-        grid-column: 2 / 3;
-        grid-row: 5 / 6;
-        height: 100%;
+        grid-row: 5;
         padding: 2vw 3vw 0.5vw;
         gap: 1vw;
-        font-size: 2vw;
-        border-bottom: none;
-        border-right: 0.16vw solid white;
     }
 
     .scale-line,
@@ -132,7 +121,7 @@
     }
 
     .panel-scheme {
-        grid-column: 1 / 2;
+        grid-column: 1;
         grid-row: 4 / 6;
         height: 100%;
         justify-content: center;
@@ -145,20 +134,20 @@
         margin-top: -2vw;
     }
 
-    .panel-number {
-        grid-column: 1 / 2;
-        grid-row: 3 / 4;
-        width: 100%;
+    /* На планшете число меняет цвет вместе с левой ячейкой */
+    .tablet-number {
         display: flex;
-        justify-content: flex-end;
-        align-items: flex-end;
-        padding: 0 2vw 2vw;
-        z-index: 2;
-        pointer-events: none;
+        position: absolute;
+        right: 2vw;
+        bottom: 2vw;
+    }
+
+    .panel-number {
+        display: none;
     }
 
     .panel-compass {
-        grid-column: 3 / 4;
+        grid-column: 3;
         grid-row: 4 / 6;
         width: 100%;
         height: 100%;
@@ -195,8 +184,26 @@
         padding: 1vw;
     }
 
+    /* Все кольца выравниваются по центру .hero */
     .ring {
+        left: auto;
+        right: auto;
+        margin: auto 0;
         border-width: 0.2vw;
+    }
+
+    .ring-left-large,
+    .ring-left-medium,
+    .ring-left-small {
+        top: 0;
+        bottom: 54vw;
+    }
+
+    .ring-right-large,
+    .ring-right-medium,
+    .ring-right-small {
+        top: 53vw;
+        bottom: 1vw;
     }
 
     .ring-left-large,
@@ -205,30 +212,10 @@
         height: 98vw;
     }
 
-    .ring-left-large {
-        top: 0;
-        left: 1vw;
-    }
-
-    .ring-right-large {
-        top: 53vw;
-        right: 1vw;
-    }
-
     .ring-left-medium,
     .ring-right-medium {
         width: 74vw;
         height: 74vw;
-    }
-
-    .ring-left-medium {
-        top: 12vw;
-        left: 13vw;
-    }
-
-    .ring-right-medium {
-        top: 65vw;
-        right: 13vw;
     }
 
     .ring-left-small,
@@ -237,30 +224,22 @@
         height: 41vw;
     }
 
-    .ring-left-small {
-        top: 29vw;
-        left: 30vw;
-    }
-
-    .ring-right-small {
-        top: 82vw;
-        right: 30vw;
-    }
-
     .ring-left-small::after,
     .ring-right-small::after {
         content: "";
         position: absolute;
         width: 17vw;
         height: 17vw;
-        top: 12vw;
-        left: 12vw;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
         border: 0.2vw solid white;
         border-radius: 50%;
     }
 
     .label {
-        font-size: 2vw;
         padding: 0.5vw 1vw;
         border-width: 0.25vw;
         border-radius: 1vw;
@@ -325,16 +304,17 @@
     .arrows-right-small {
         width: 4vw;
         top: 18vw;
-        right: -1vw;
+        right: -1.5vw;
         transform: rotate(176deg) scaleY(-1);
+        left: auto;
     }
 
     .arrows-right-medium {
         width: 11vw;
-        bottom: 6vw;
+        bottom: 5.5vw;
         left: 8vw;
-        right: auto;
         transform: rotate(19deg) scaleY(-1);
+        top: auto;
     }
 
     /* Второй блок */
@@ -343,7 +323,7 @@
         padding-top: 4vw;
     }
 
-    .navigation .coordinates img {
+    .coordinates img {
         height: 10vw;
     }
 
@@ -418,7 +398,8 @@
         gap: 4vw;
     }
 
-    .navigation-row .dot {
+    .navigation-row .dot,
+    .flight-signal .dot {
         width: 7vw;
         height: 7vw;
     }
@@ -460,7 +441,6 @@
     .map .bird {
         width: 11vw;
         top: 1vw;
-        left: 0;
     }
 
     .map .star {
@@ -506,15 +486,6 @@
         white-space: nowrap;
     }
 
-    .flight-signal .dots {
-        gap: 2vw;
-    }
-
-    .flight-signal .dot {
-        width: 7vw;
-        height: 7vw;
-    }
-
     .flight-info {
         display: flex;
         flex-direction: column;
@@ -549,14 +520,6 @@
         grid-template-rows: 16vw 16vw 26vw 33vw 55vw 42vw 53vw;
     }
 
-    .panel:has(.panel-left:hover) .panel-number {
-        color: white;
-    }
-
-    .panel-number:hover {
-        color: #05241E;
-    }
-
     .panel-left {
         height: 100%;
         grid-column: 1 / 3;
@@ -575,7 +538,6 @@
     .panel-intro .signal {
         width: 6vw;
         font-size: 3vw;
-        white-space: nowrap;
     }
 
     .panel-bird-large img {
@@ -593,24 +555,28 @@
         height: 2vw;
     }
 
-    .panel-human {
-        grid-column: 3 / 4;
-        grid-row: 1 / 2;
+    .panel-human,А
+    .panel-scale,
+    .panel-position,
+    .panel-scheme {
+        grid-column: 3;
+    }
+
+    .panel-human,
+    .panel-scale {
         padding: 2vw;
-        font-size: 3vw;
-        border-top: none;
         border-right: none;
         border-bottom: 0.16vw solid white;
     }
 
+    .panel-human {
+        grid-row: 1;
+        font-size: 3vw;
+        border-top: none;
+    }
+
     .panel-scale {
-        grid-column: 3 / 4;
-        grid-row: 2 / 3;
-        padding: 2vw;
-        font-size: 2vw;
-        gap: 1vw;
-        border-right: none;
-        border-bottom: 0.16vw solid white;
+        grid-row: 2;
     }
 
     .scale-line,
@@ -622,14 +588,9 @@
         height: 1vw;
     }
 
-    .scale-numbers {
-        font-size: 2vw;
-    }
-
     .panel-position {
         border-bottom: 0.16vw solid white;
-        grid-column: 3 / 4;
-        grid-row: 3 / 4;
+        grid-row: 3;
         font-size: 4vw;
         padding: 2vw;
         align-items: flex-end;
@@ -640,8 +601,7 @@
     }
 
     .panel-scheme {
-        grid-column: 3 / 4;
-        grid-row: 4 / 5;
+        grid-row: 4;
         border-top: none;
         border-right: none;
     }
@@ -653,7 +613,7 @@
 
     .panel-bird {
         grid-column: 1 / 4;
-        grid-row: 5 / 6;
+        grid-row: 5;
         padding: 4vw 2vw 3vw;
         border-top: 0.16vw solid white;
         border-bottom: 0.16vw solid white;
@@ -661,7 +621,6 @@
 
     .panel-bird img {
         width: 86vw;
-        margin: 0 auto;
         transform: none;
     }
 
@@ -686,7 +645,7 @@
 
     .panel-data {
         grid-column: 1 / 4;
-        grid-row: 6 / 7;
+        grid-row: 6;
         border-bottom: 0.16vw solid white;
     }
 
@@ -704,8 +663,8 @@
     }
 
     .panel-compass {
-        grid-column: 1 / 2;
-        grid-row: 7 / 8;
+        grid-column: 1;
+        grid-row: 7;
         border-top: none;
         border-right: 0.16vw solid white;
     }
@@ -714,15 +673,18 @@
         transform: scale(2.8);
     }
 
+    .tablet-number {
+        display: none;
+    }
+
     .panel-number {
+        display: flex;
+        width: 100%;
         height: 100%;
         grid-column: 2 / 4;
-        grid-row: 7 / 8;
+        grid-row: 7;
         padding: 4vw 5vw;
-        justify-content: flex-start;
         align-items: flex-start;
-        pointer-events: auto;
-        z-index: auto;
     }
 
     .panel-number .panel-value {
@@ -738,10 +700,6 @@
 
     .tracks {
         padding-top: 4vw;
-    }
-
-    .tracks .coordinates img {
-        height: 10vw;
     }
 
     .tracks-content {
