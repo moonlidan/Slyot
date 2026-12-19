@@ -5,11 +5,11 @@
     /* Пятый блок */
 
     .panel {
-        display: grid;
-        grid-template-columns: 43% 34% 23%;
-        grid-template-rows: 24vw 4vw 24vw 3vw 15vw;
-        height: auto;
-    }
+    display: grid;
+    grid-template-columns: 43% 34% 23%;
+    grid-template-rows: 24vw 4vw 24vw 3vw 1fr;
+    height: auto;
+}
 
     .panel-main,
     .panel-middle,
@@ -516,9 +516,10 @@
     /* Пятый блок */
 
     .panel {
-        grid-template-columns: 59% 3% 38%;
-        grid-template-rows: 16vw 16vw 26vw 33vw 55vw 42vw 53vw;
-    }
+    grid-template-columns: 59% 3% 38%;
+    grid-template-rows: 16vw 16vw 26vw 33vw 55vw 42vw 53vw;
+    height: auto;
+}
 
     .panel-left {
         height: 100%;
@@ -555,7 +556,7 @@
         height: 2vw;
     }
 
-    .panel-human,А
+    .panel-human,
     .panel-scale,
     .panel-position,
     .panel-scheme {

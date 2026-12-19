@@ -49,7 +49,7 @@
 
 .navigation-content .compass-arrow {
     transition: transform 1s;
-    transform-origin: 54% 47%;
+    transform-origin: 53% 47%;
 }
 
 .navigation-content .compass:hover .compass-arrow {
@@ -84,7 +84,7 @@
     .map-scroll::after {
         content: "";
         display: block;
-        height: 190vh;
+        height: 300vh;
     }
 
     .map-stage {
@@ -95,7 +95,7 @@
     .map .bird {
         animation: bird-move 1s linear both;
         animation-timeline: --map;
-        animation-range: cover 100vh cover 290vh;
+        animation-range: cover 100vh cover 400vh;
     }
 
     @media (max-width: 475px) {

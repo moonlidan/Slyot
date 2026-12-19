@@ -269,8 +269,8 @@ img {
 }
 
 .north {
-    top: 0;
-    left: 17vw;
+    top: 0.5vw;
+    left: 16.5vw;
 }
 
 .south {
@@ -279,13 +279,13 @@ img {
 }
 
 .west {
-    top: 15vw;
-    left: 2vw;
+    top: 15.5vw;
+    left: 1.5vw;
 }
 
 .east {
-    top: 15vw;
-    left: 31vw;
+    top: 16vw;
+    left: 30.5vw;
 }
 
 .navigation-text {
