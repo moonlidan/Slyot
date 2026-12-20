@@ -519,7 +519,7 @@
 }
 
 .panel-compass .compass-arrow {
-    transform-origin: 53% 47%;
+    transform-origin: 53.5% 46.5%;
     transition: transform 1s;
 }
 
@@ -547,11 +547,11 @@
 
 @keyframes analyzer-move {
     from {
-        transform: scaleY(0.3);
+        transform: scale(1.3, 0.3);
     }
 
     to {
-        transform: scaleY(1.3);
+        transform: scale(1.3, 1);
     }
 }
 
